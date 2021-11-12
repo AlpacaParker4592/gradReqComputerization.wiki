@@ -1,1 +1,2 @@
-Welcome to the gradReqComputerization wiki!
+Home입니다.
+오른쪽 사이드바에서 추가적인 정보를 확인하십시오.
